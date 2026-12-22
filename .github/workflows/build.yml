@@ -44,3 +44,5 @@ jobs:
         with:
           name: app-ipa
           path: ChineseGame-unsigned.ipa
+
+# retrigger: run #1 was cancelled before starting (GitHub macOS runner capacity, 2026-12-22)
