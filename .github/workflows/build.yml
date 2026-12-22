@@ -1,3 +1,4 @@
+# retrigger: run #5 was cancelled before runner assignment (2026-12-23)
 name: Build unsigned IPA
 
 on:
